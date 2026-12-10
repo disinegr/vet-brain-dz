@@ -1,0 +1,16 @@
+body.vb-preview-course .vb-course-trust-card, body.vb-preview-course .vb-course-hero-trust-mobile { display: none; }
+body.vb-preview-course .vb-course-hero-img { object-position: center bottom; }
+@media (max-width: 768px) {
+  body.vb-preview-course .vb-course-hero-visual { aspect-ratio: 16 / 9 !important; min-height: 0 !important; height: auto !important; overflow: hidden; }
+  body.vb-preview-course .vb-course-hero-img-frame, body.vb-preview-course .vb-course-hero-img-frame picture, body.vb-preview-course .vb-course-hero-img { width: 100% !important; height: 100% !important; min-height: 0 !important; }
+  body.vb-preview-course .vb-course-hero-img { object-fit: contain !important; object-position: center !important; transform: none !important; }
+}
+
+@media (max-width: 480px) { body.vb-preview-course .vb-course-hero-visual { aspect-ratio: 1024 / 649 !important; } }
+
+/* The square gastroenterology cutout fills the hero height without extra scaling. */
+@media (min-width: 1280px) {
+  body.vb-preview-course--gastro .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
+    transform: none;
+  }
+}
