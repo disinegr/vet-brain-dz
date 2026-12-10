@@ -14,3 +14,22 @@ body.vb-preview-course .vb-course-hero-img { object-position: center bottom; }
     transform: none;
   }
 }
+/* At compact desktop widths the square cutout follows the column width,
+   leaving unused space above the doctors. Keep their lower edge on the hero. */
+@media (min-width: 769px) and (max-width: 1099px) {
+  body.vb-preview-course--gastro .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-visual,
+  body.vb-preview-course--gastro .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img-frame {
+    overflow: visible !important;
+  }
+
+  body.vb-preview-course--gastro .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
+    transform: translateX(-4%) scale(1.16) !important;
+    transform-origin: center bottom;
+  }
+}
+
+@media (min-width: 1100px) and (max-width: 1279px) {
+  body.vb-preview-course--gastro .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-main {
+    min-height: clamp(480px, calc(100vw - 720px), 520px);
+  }
+}
