@@ -1,0 +1,90 @@
+/* One phone hero image frame across all course and webinar detail pages. */
+@media (max-width: 430px) {
+  .vb-course-page .vb-course-hero-wrap .vb-course-hero-visual {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    flex: 0 0 auto !important;
+    aspect-ratio: 1.08 !important;
+    overflow: hidden !important;
+    border-radius: 18px !important;
+  }
+
+  .vb-course-page .vb-course-hero-wrap .vb-course-hero-img-frame,
+  .vb-course-page .vb-course-hero-wrap .vb-course-hero-img-frame picture {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: hidden !important;
+    border-radius: 18px !important;
+  }
+
+  .vb-course-page .vb-course-hero-wrap .vb-course-hero-img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    transform: none !important;
+    border-radius: 18px !important;
+  }
+}
+/* The original therapy page uses the same phone frame as preview detail pages. */
+@media (min-width: 431px) and (max-width: 480px) {
+  body.vb-therapy-phone .vb-course-page .vb-course-hero-visual {
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: 4 / 3 !important;
+  }
+}
+@media (max-width: 480px) {
+  body.vb-therapy-phone .vb-course-page .vb-course-hero-img {
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .vb-course-page .vb-course-title {
+    font-size: clamp(22px, 6.1vw, 26px) !important;
+    font-weight: 700 !important;
+    line-height: 1.14 !important;
+    overflow-wrap: anywhere !important;
+    hyphens: auto;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  body.single-courses .vb-course-page .vb-course-hero-wrap .vb-course-hero-img,
+  body.vb-new-webinar .vb-course-page .vb-course-hero-wrap .vb-course-hero-img {
+    object-position: center top !important;
+    object-fit: cover !important;
+  }
+
+  .vb-course-page .vb-course-hero-info-top .vb-course-badges {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+    height: auto;
+  }
+}
+
+@media (max-width: 430px) {
+  body.vb-catalog-photo .vb-course-hero-info {
+    container-type: inline-size;
+  }
+  body.vb-catalog-photo .vb-course-page .vb-course-hero-wrap .vb-course-hero-visual {
+    height: calc(100cqw / 1.08) !important;
+  }
+}

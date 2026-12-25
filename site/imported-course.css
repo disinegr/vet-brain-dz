@@ -1,0 +1,38 @@
+/* Imported detail pages: original cutouts for desktop, newly composed scenes for phones. */
+body.vb-imported-page .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
+  object-position: center bottom !important;
+}
+@media (min-width: 769px) {
+  body.vb-imported-page .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img-frame picture {
+    align-items: flex-end;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  body.vb-imported-page .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-visual {
+    aspect-ratio: 1024 / 649 !important;
+  }
+}
+@media (min-width: 431px) and (max-width: 480px) {
+  body.vb-imported-page .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-visual {
+    aspect-ratio: 4 / 3 !important;
+  }
+}
+@media (max-width: 480px) {
+  body.vb-imported-page .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+}
+
+@media (max-width: 430px) {
+  body.vb-imported-page.vb-branded-phone .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
+    object-position: center top !important;
+  }
+}
+
+/* Keep the mark on the right inside the phone crop of the wide catalog photo. */
+@media (max-width: 480px) {
+  body.vb-imported-page.vb-catalog-photo .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
+    object-position: right center !important;
+  }
+}

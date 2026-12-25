@@ -38,6 +38,10 @@
     tabShell.classList.add('is-thumb-ready');
   };
   const selectTab = kind => {
+    if (!tabs.some(tab => tab.dataset.tab === kind)) return;
+    if (history.state?.catalogTab !== kind) {
+      history.replaceState({ ...history.state, catalogTab: kind }, '');
+    }
     tabs.forEach(tab => {
       const active = tab.dataset.tab === kind;
       tab.classList.toggle('is-active', active);
@@ -47,7 +51,7 @@
     updateThumb();
   };
   tabs.forEach(tab => tab.addEventListener('click', () => selectTab(tab.dataset.tab)));
-  const requestedTab = new URLSearchParams(location.search).get('tab');
+  const requestedTab = history.state?.catalogTab ?? new URLSearchParams(location.search).get('tab');
   if (tabs.some(tab => tab.dataset.tab === requestedTab)) selectTab(requestedTab);
   document.querySelectorAll('[data-prototype-tab]').forEach(link => {
     link.addEventListener('click', () => selectTab(link.dataset.prototypeTab));
