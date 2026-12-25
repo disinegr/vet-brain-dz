@@ -1498,6 +1498,23 @@ body.single-courses:has(.vb-course-steps) {
   }
 }
 
+@media (min-width: 1280px) and (max-width: 1599px) {
+  .vb-course-page .vb-course-section--pathology .vb-course-pathology-cta-text {
+    box-sizing: border-box;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: none;
+    padding-right: 4px;
+    padding-left: 16px;
+    font-size: clamp(18px, 1.45vw, 21px);
+  }
+
+  .vb-course-page .vb-course-section--pathology .vb-course-pathology-cta-media {
+    flex: 0 0 72px;
+    width: 72px;
+  }
+}
+
 /* Keep the discount copy inside the space between its decorations. */
 @media (min-width: 1440px) {
   .vb-course-page .vb-course-tariff-promo__text {

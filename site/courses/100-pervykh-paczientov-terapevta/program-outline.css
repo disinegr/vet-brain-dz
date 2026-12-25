@@ -20,7 +20,7 @@
 }
 
 .vb-course-page .vb-course-program-outline__modules .vb-course-acc-module > summary {
-  grid-template-columns: max-content minmax(0, 1fr) 48px;
+  grid-template-columns: 100px minmax(0, 1fr) 48px;
   gap: 16px;
   padding: 24px 24px 24px 16px;
 }
@@ -32,6 +32,7 @@
 .vb-course-page .vb-course-program-outline__modules .vb-course-acc-module__num {
   color: #ddf1f4;
   font-size: 76px;
+  white-space: nowrap;
   text-align: left;
 }
 
@@ -166,7 +167,7 @@
 
 @media (max-width: 600px) {
   .vb-course-page .vb-course-program-outline__modules .vb-course-acc-module > summary {
-    grid-template-columns: max-content minmax(0, 1fr) 36px;
+    grid-template-columns: 60px minmax(0, 1fr) 36px;
     gap: 16px;
     padding: 18px 16px 18px 12px;
   }

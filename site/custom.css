@@ -986,14 +986,8 @@ a.home-partners__card:hover {
   }
 }
 
-/* Give course covers their full composition on narrow phones. */
+/* Keep the catalog tabs comfortable on narrow phones. */
 @media (max-width: 425px) {
-  .home-course-card:not([data-course-kind="webinar"]) .home-course-card__media {
-    flex: 0 0 auto;
-    height: auto;
-    aspect-ratio: 1.56;
-  }
-
   .home-catalog-tabs-shell {
     justify-content: flex-start;
     gap: 10px;
@@ -1013,5 +1007,18 @@ a.home-partners__card:hover {
     min-width: max-content;
     padding-inline: 12px;
     white-space: nowrap;
+  }
+}
+
+/* Give course and webinar covers enough height from 320 to 430 px. */
+@media (min-width: 320px) and (max-width: 430px) {
+  .home-course-card__media {
+    min-height: 210px;
+  }
+
+  .home-course-card:not([data-course-kind="webinar"]) .home-course-card__media {
+    flex: 0 0 auto;
+    height: auto;
+    aspect-ratio: 3 / 2;
   }
 }

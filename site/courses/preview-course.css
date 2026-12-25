@@ -8,10 +8,10 @@ body.vb-preview-course .vb-course-hero-img { object-position: center bottom; }
 
 @media (max-width: 480px) { body.vb-preview-course .vb-course-hero-visual { aspect-ratio: 1024 / 649 !important; } }
 
-/* The taller two-doctor cutout keeps its feet at the lower edge and a small head margin. */
+/* Fill the desktop hero while preserving the full sleeves inside the cutout. */
 @media (min-width: 769px) {
   body.vb-preview-course--gastro .vb-course-page .vb-course-hero-wrap--preview .vb-course-hero-img {
-    transform: scale(.96) !important;
+    transform: scale(1.15) !important;
     transform-origin: center bottom;
   }
 }
