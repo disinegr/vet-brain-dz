@@ -32,11 +32,9 @@
   const updateThumb = () => {
     const active = tabs.find(tab => tab.classList.contains('is-active'));
     if (!active || !thumb || !tabShell) return;
-    const shell = tabShell.getBoundingClientRect();
-    const rect = active.getBoundingClientRect();
-    thumb.style.width = `${rect.width}px`;
-    thumb.style.height = `${rect.height}px`;
-    thumb.style.transform = `translate(${rect.left - shell.left}px, ${rect.top - shell.top}px)`;
+    thumb.style.width = `${active.offsetWidth}px`;
+    thumb.style.height = `${active.offsetHeight}px`;
+    thumb.style.transform = `translate(${active.offsetLeft}px, ${active.offsetTop}px)`;
     tabShell.classList.add('is-thumb-ready');
   };
   const selectTab = kind => {
